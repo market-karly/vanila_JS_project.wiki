@@ -1,16 +1,16 @@
 멋쟁이사자 프론트엔드 스쿨 4기 LAB 11 마켓칼리 프로젝트의 wiki페이지 오신 것을 환영해요!😆
+
 저희 팀의 룰과 스프린트 과정에서의 발자취를 남기는 공간입니다.
 
-### LAB11 프로젝트 구성원을 소개합니다😃
----
+
+## LAB11 프로젝트 구성원을 소개합니다😃
 
 |[윤새한](https://github.com/ovelute53)|[백승연](https://github.com/qorbaxk)|[김성은](https://github.com/sungeunnn)|[전원근](https://github.com/supermantoman)|[전하준](https://github.com/Majesty-jun)|
 |---|---|---|---|---|
 |![윤새한](https://user-images.githubusercontent.com/116064230/215094890-e23e9f24-df6d-4663-b52f-9cf3577d8a6f.png)|![백승연](https://user-images.githubusercontent.com/116064230/215094501-0bb7921b-0f01-4dff-89a8-3b4f965146a8.png)|![김성은](https://user-images.githubusercontent.com/116064230/215095913-3ce7754d-d5a1-48ba-a2da-99b63819f7db.png)|![전원근](https://user-images.githubusercontent.com/116064230/215096332-3d3c2245-6427-48e3-8610-8008c339d39e.png)|![김하준](https://user-images.githubusercontent.com/116064230/215095808-2d01c0a1-f029-418d-b265-34fcd8a598c2.png)|
 
 
-### 데일리 스크럼
----
+## 데일리 스크럼
 
 #### 프로젝트 1주차 (1월 27일~2월 4일)
 |일|월|화|수|목|금|토|
@@ -31,8 +31,7 @@
 |26|27|28|||||
 
 
-### 주간 스프린트 회의
----
+## 주간 스프린트 회의
 
 |Week1|Week2|
 |---|---|

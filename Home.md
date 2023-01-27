@@ -6,14 +6,10 @@
 |윤새한
 |[윤새한](https://github.com/ovelute53)|[백승연](https://github.com/qorbaxk)|[김성은](https://github.com/sungeunnn)|[전원근](https://github.com/supermantoman)|[전하준](https://github.com/Majesty-jun)|
 |---|---|---|---|---|
+|![image](https://user-images.githubusercontent.com/116064230/215094890-e23e9f24-df6d-4663-b52f-9cf3577d8a6f.png)|
+|![image](https://user-images.githubusercontent.com/116064230/215094501-0bb7921b-0f01-4dff-89a8-3b4f965146a8.png)|
+|![image](https://user-images.githubusercontent.com/116064230/215094791-943b1e08-bb8a-4bb0-94e7-45ebc089a28c.png)|
 |
-![image](https://user-images.githubusercontent.com/116064230/215094501-0bb7921b-0f01-4dff-89a8-3b4f965146a8.png)|
-
-류하준(HajunRyu) | 신봉철(Bcroun) | 최수혁(choisuhyeok1255)
-
-[류하준(HajunRyu)](https://github.com/HaJunRyu)	[신봉철(Bcroun)](https://github.com/bcround)	[최수혁(choisuhyeok1255)](https://github.com/choisuhyeok1255)
-류하준의 프로필 사진	신봉철의 프로필 사진	최수혁의 프로필 사진
-
 
 ## 데일리 스크럼
 

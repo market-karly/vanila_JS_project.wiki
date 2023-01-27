@@ -6,7 +6,7 @@
 |윤새한
 |[윤새한](https://github.com/ovelute53)|[백승연](https://github.com/qorbaxk)|[김성은](https://github.com/sungeunnn)|[전원근](https://github.com/supermantoman)|[전하준](https://github.com/Majesty-jun)|
 |---|---|---|---|---|
-|![윤새한](https://user-images.githubusercontent.com/116064230/215094890-e23e9f24-df6d-4663-b52f-9cf3577d8a6f.png)|![백승연](https://user-images.githubusercontent.com/116064230/215094501-0bb7921b-0f01-4dff-89a8-3b4f965146a8.png)|![김성은](https://user-images.githubusercontent.com/116064230/215095913-3ce7754d-d5a1-48ba-a2da-99b63819f7db.png)|![전원근](https://user-images.githubusercontent.com/116064230/215095734-0ba8c6d9-40bd-48f6-a6d4-19fcefb205e5.png)|![김하준](https://user-images.githubusercontent.com/116064230/215095808-2d01c0a1-f029-418d-b265-34fcd8a598c2.png)|
+|![윤새한](https://user-images.githubusercontent.com/116064230/215094890-e23e9f24-df6d-4663-b52f-9cf3577d8a6f.png)|![백승연](https://user-images.githubusercontent.com/116064230/215094501-0bb7921b-0f01-4dff-89a8-3b4f965146a8.png)|![김성은](https://user-images.githubusercontent.com/116064230/215095913-3ce7754d-d5a1-48ba-a2da-99b63819f7db.png)|![전원근](https://user-images.githubusercontent.com/116064230/215096332-3d3c2245-6427-48e3-8610-8008c339d39e.png)|![김하준](https://user-images.githubusercontent.com/116064230/215095808-2d01c0a1-f029-418d-b265-34fcd8a598c2.png)|
 
 
 ## 데일리 스크럼

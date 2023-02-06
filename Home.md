@@ -24,7 +24,7 @@
 #### 프로젝트 2주차 (2월 5일~2월 9일)
 |일|월|화|수|목|금|토|
 |---|---|---|---|---|---|---|
-||||[1](https://github.com/market-karly/vanila_JS_project/wiki/23%EB%85%84-02%EC%9B%94-1%EC%9D%BC-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC-%ED%9A%8C%EC%9D%98)|2|3|4|
+||||[1](https://github.com/market-karly/vanila_JS_project/wiki/23%EB%85%84-02%EC%9B%94-1%EC%9D%BC-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC-%ED%9A%8C%EC%9D%98)|[2](https://github.com/market-karly/vanila_JS_project/wiki/23.02.02-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)|3|4|
 |5|6|7|8|9|10|11|
 |12|13|14|15|16|17|18|
 |19|20|21|22|23|24|25|

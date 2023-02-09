@@ -7,4 +7,5 @@
 <li><a href="https://github.com/market-karly/vanila_JS_project/wiki/23.02.02-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC">23.02.02 데일리 스크럼</a></li>
 <li><a href="https://github.com/market-karly/vanila_JS_project/wiki/23.02.03-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC">23.02.03 데일리 스크럼</a></li>
 <li><a href="https://github.com/market-karly/vanila_JS_project/wiki/23.02.06-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC">23.02.06 데일리 스크럼</a></li>
+<li><a href="https://github.com/market-karly/vanila_JS_project/wiki/23.02.07-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC">23.02.07 데일리 스크럼</a></li>
 </ul>
